@@ -1,0 +1,332 @@
+/* MIRAGE☆CODE — 演出动画与关键帧 */
+
+/* ===== 舞台 / 背景 / CG 过渡 ===== */
+@keyframes mc-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes mc-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes mc-cg-flash-in {
+  0% { opacity: 0; filter: brightness(2.4); }
+  22% { opacity: 1; filter: brightness(1.9); }
+  100% { opacity: 1; filter: brightness(1); }
+}
+
+@keyframes mc-ken-burns {
+  0% { transform: scale(1.02) translate3d(0, 0, 0); }
+  50% { transform: scale(1.075) translate3d(-10px, -6px, 0); }
+  100% { transform: scale(1.02) translate3d(0, 0, 0); }
+}
+
+/* ===== 镜头震动 ===== */
+@keyframes mc-cam-shake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  15% { transform: translate3d(-7px, 4px, 0); }
+  30% { transform: translate3d(7px, -5px, 0); }
+  45% { transform: translate3d(-6px, -3px, 0); }
+  60% { transform: translate3d(5px, 4px, 0); }
+  75% { transform: translate3d(-3px, -2px, 0); }
+  90% { transform: translate3d(2px, 1px, 0); }
+}
+
+@keyframes mc-cam-shake-heavy {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  10% { transform: translate3d(-14px, 8px, 0) scale(1.015); }
+  20% { transform: translate3d(13px, -10px, 0) scale(1.018); }
+  32% { transform: translate3d(-11px, -6px, 0) scale(1.012); }
+  44% { transform: translate3d(10px, 8px, 0) scale(1.014); }
+  56% { transform: translate3d(-8px, 5px, 0) scale(1.008); }
+  68% { transform: translate3d(7px, -5px, 0) scale(1.006); }
+  80% { transform: translate3d(-4px, 3px, 0) scale(1.003); }
+  92% { transform: translate3d(2px, -2px, 0) scale(1); }
+}
+
+/* ===== 立绘待机呼吸与一次性演出 ===== */
+@keyframes mc-char-breath {
+  0%, 100% { transform: translate3d(0, 0, 0) scaleY(1); }
+  50% { transform: translate3d(0, -2.5px, 0) scaleY(1.0045); }
+}
+
+@keyframes mc-char-hop {
+  0% { transform: translate3d(0, 0, 0) scale(1, 1); }
+  18% { transform: translate3d(0, 6px, 0) scale(1.02, 0.97); }
+  48% { transform: translate3d(0, -34px, 0) scale(0.985, 1.02); }
+  76% { transform: translate3d(0, 4px, 0) scale(1.012, 0.988); }
+  100% { transform: translate3d(0, 0, 0) scale(1, 1); }
+}
+
+@keyframes mc-char-bounce {
+  0% { transform: translate3d(0, 0, 0) scale(1, 1); }
+  15% { transform: translate3d(0, -22px, 0) scale(0.99, 1.015); }
+  32% { transform: translate3d(0, 3px, 0) scale(1.015, 0.985); }
+  52% { transform: translate3d(0, -14px, 0) scale(0.995, 1.01); }
+  72% { transform: translate3d(0, 2px, 0) scale(1.008, 0.992); }
+  88% { transform: translate3d(0, -5px, 0) scale(1, 1); }
+  100% { transform: translate3d(0, 0, 0) scale(1, 1); }
+}
+
+@keyframes mc-char-shake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  14% { transform: translate3d(-10px, 0, 0) rotate(-0.6deg); }
+  28% { transform: translate3d(10px, 0, 0) rotate(0.6deg); }
+  42% { transform: translate3d(-8px, 0, 0) rotate(-0.45deg); }
+  56% { transform: translate3d(8px, 0, 0) rotate(0.45deg); }
+  72% { transform: translate3d(-4px, 0, 0) rotate(-0.2deg); }
+  86% { transform: translate3d(3px, 0, 0) rotate(0.15deg); }
+}
+
+@keyframes mc-char-nod {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  28% { transform: translate3d(0, 14px, 0) rotate(0.5deg); }
+  56% { transform: translate3d(0, -2px, 0) rotate(-0.2deg); }
+  78% { transform: translate3d(0, 7px, 0) rotate(0.25deg); }
+}
+
+@keyframes mc-char-slide-in {
+  0% { opacity: 0; transform: translate3d(58px, 0, 0) scale(0.985); }
+  70% { opacity: 1; transform: translate3d(-5px, 0, 0) scale(1.002); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-char-slide-in-left {
+  0% { opacity: 0; transform: translate3d(-58px, 0, 0) scale(0.985); }
+  70% { opacity: 1; transform: translate3d(5px, 0, 0) scale(1.002); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-char-fade-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes mc-char-shrink {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  35% { transform: translate3d(0, 18px, 0) scale(0.955, 0.94); }
+  70% { transform: translate3d(0, 14px, 0) scale(0.97, 0.96); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-char-fade-out {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(0, 10px, 0); }
+}
+
+@keyframes mc-char-slide-out {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(64px, 0, 0); }
+}
+
+@keyframes mc-char-slide-out-left {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(-64px, 0, 0); }
+}
+
+/* ===== 漫画表情贴纸 FX ===== */
+@keyframes mc-fx-pop {
+  0% { opacity: 0; transform: scale(0.35) rotate(-14deg) translateY(10px); }
+  58% { opacity: 1; transform: scale(1.16) rotate(4deg) translateY(-4px); }
+  80% { opacity: 1; transform: scale(0.95) rotate(-2deg) translateY(0); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg) translateY(0); }
+}
+
+@keyframes mc-fx-float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-1.5deg); }
+  50% { transform: translate3d(0, -6px, 0) rotate(2.5deg); }
+}
+
+@keyframes mc-fx-sweat-drop {
+  0%, 100% { transform: translate3d(0, 0, 0) scaleY(1); }
+  50% { transform: translate3d(0, 5px, 0) scaleY(1.06); }
+}
+
+@keyframes mc-fx-steam-puff {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(0.96); opacity: 0.92; }
+  50% { transform: translate3d(3px, -9px, 0) scale(1.07); opacity: 1; }
+}
+
+@keyframes mc-fx-pulse {
+  0%, 100% { transform: scale(0.96); }
+  50% { transform: scale(1.09); }
+}
+
+/* ===== 无人机漂浮 ===== */
+@keyframes mc-drone-hover {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-2.5deg); }
+  35% { transform: translate3d(6px, -11px, 0) rotate(2deg); }
+  70% { transform: translate3d(-5px, -5px, 0) rotate(-1deg); }
+}
+
+/* ===== 全屏特技效果 ===== */
+@keyframes mc-eff-flash {
+  0% { opacity: 0; }
+  18% { opacity: 0.94; }
+  100% { opacity: 0; }
+}
+
+@keyframes mc-eff-flash-red {
+  0% { opacity: 0; }
+  16% { opacity: 0.56; }
+  45% { opacity: 0.18; }
+  68% { opacity: 0.44; }
+  100% { opacity: 0; }
+}
+
+@keyframes mc-eff-scan {
+  0% { transform: translateY(-10%); opacity: 0; }
+  10% { opacity: 1; }
+  88% { opacity: 0.95; }
+  100% { transform: translateY(112%); opacity: 0; }
+}
+
+@keyframes mc-eff-fade-black {
+  0% { opacity: 0; }
+  38% { opacity: 1; }
+  64% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes mc-curtain-close-l {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(0%); }
+}
+
+@keyframes mc-curtain-close-r {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(0%); }
+}
+
+@keyframes mc-curtain-open-l {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes mc-curtain-open-r {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes mc-eff-spotlight {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  80% { opacity: 0.85; }
+  100% { opacity: 0; }
+}
+
+/* ===== HUD / 扫描 / 警报 ===== */
+@keyframes mc-hud-scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(720px); }
+}
+
+@keyframes mc-alert-vignette {
+  0%, 100% { opacity: 0.52; }
+  50% { opacity: 0.92; }
+}
+
+@keyframes mc-signal-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.55; }
+}
+
+/* ===== 声波条 (Comms) ===== */
+@keyframes mc-eq-active {
+  0%, 100% { transform: scaleY(0.28); }
+  25% { transform: scaleY(0.95); }
+  50% { transform: scaleY(0.45); }
+  75% { transform: scaleY(0.86); }
+}
+
+/* ===== 悬浮入场 / Toast / HUD 简讯 / 选项 ===== */
+@keyframes mc-slide-in-right {
+  0% { opacity: 0; transform: translate3d(32px, -4px, 0) scale(0.97); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-slide-in-top {
+  0% { opacity: 0; transform: translate3d(0, -14px, 0) scale(0.96); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-comms-enter-l {
+  0% { opacity: 0; transform: translate3d(-28px, -8px, 0) scale(0.94); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-comms-enter-r {
+  0% { opacity: 0; transform: translate3d(28px, -8px, 0) scale(0.94); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-choice-enter {
+  0% { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.96); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-shimmer-sweep {
+  0% { transform: translateX(-140%) skewX(-18deg); }
+  100% { transform: translateX(260%) skewX(-18deg); }
+}
+
+@keyframes mc-modal-enter {
+  0% { opacity: 0; transform: translateY(14px) scale(0.975); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ===== 标题界面 ===== */
+@keyframes mc-logo-enter {
+  0% { opacity: 0; transform: translate3d(-24px, 16px, 0) scale(0.95); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes mc-logo-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -6px, 0); }
+}
+
+@keyframes mc-menu-enter {
+  0% { opacity: 0; transform: translate3d(-22px, 0, 0); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes mc-particle-drift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 30px, 0) scale(0.7) rotate(0deg);
+  }
+  15% { opacity: var(--p-opacity, 0.7); }
+  85% { opacity: var(--p-opacity, 0.55); }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--p-dx, 48px), -140px, 0) scale(1.1) rotate(110deg);
+  }
+}
+
+@keyframes mc-star-twinkle {
+  0%, 100% { opacity: 0.28; transform: scale(0.78) rotate(0deg); }
+  50% { opacity: 0.96; transform: scale(1.14) rotate(18deg); }
+}
+
+/* ===== 减弱动态偏好 ===== */
+@media (prefers-reduced-motion: reduce) {
+  .mc-title-bg-img,
+  .mc-title-logo-float,
+  .mc-particle,
+  .mc-drone-float,
+  .mc-char-breath,
+  .mc-fx-inner,
+  .mc-menu-item,
+  .mc-comms-card,
+  .mc-choice-btn,
+  .mc-choice-btn::after,
+  .mc-eq-bar,
+  .mc-signal-dot,
+  .mc-hud-scan-beam,
+  .mc-hud-alert-vignette {
+    animation: none !important;
+  }
+}

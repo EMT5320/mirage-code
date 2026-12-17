@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 136" role="img" aria-label="汗滴">
+  <defs>
+    <linearGradient id="water" x1=".2" x2=".68" y2="1"><stop stop-color="#efffff"/><stop offset=".4" stop-color="#92f5ff"/><stop offset=".82" stop-color="#4ec3ff"/><stop offset="1" stop-color="#7296f5"/></linearGradient>
+    <path id="drop" d="M51 10C54 36 93 62 90 92C88 115 70 127 49 125C24 123 12 101 17 78C21 59 42 39 51 10Z"/>
+  </defs>
+  <g stroke-linejoin="round"><use href="#drop" stroke="white" stroke-width="13"/><use href="#drop" fill="url(#water)" stroke="#348fdf" stroke-width="5"/></g>
+  <path d="M23 94Q45 122 78 98Q68 122 44 117Q27 112 23 94Z" fill="#acffff"/>
+  <path d="M31 84Q31 73 44 56" fill="none" stroke="white" stroke-linecap="round" stroke-width="10"/>
+  <circle cx="33" cy="96" r="4" fill="white"/><ellipse cx="78" cy="89" rx="3.5" ry="7" fill="#d4ffff"/>
+  <path d="M87 23Q88 38 101 40Q88 42 87 56Q85 42 73 40Q85 39 87 23Z" fill="white" stroke="#66c8ff" stroke-width="2.8"/>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "mirage-code-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:web": "VITE_IMG_EXT=webp tsc -b && VITE_IMG_EXT=webp vite build && python3 ../tools/convert_dist_webp.py",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "check-script": "tsx scripts/check-script.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  }
+}

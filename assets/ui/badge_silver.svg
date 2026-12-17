@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img" aria-label="怪盗 Silver">
+  <defs>
+    <linearGradient id="moon" x1="0" y1=".1" x2=".64" y2="1"><stop stop-color="#fff"/><stop offset=".41" stop-color="#ddfaff"/><stop offset=".75" stop-color="#9fc5fa"/><stop offset="1" stop-color="#cbbffc"/></linearGradient>
+    <path id="crescent" d="M91 13A59 59 0 1 0 130 88A51 51 0 1 1 91 13Z"/>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#crescent" stroke="white" stroke-width="7"/><use href="#crescent" fill="url(#moon)" stroke="#465e9e" stroke-width="3"/>
+    <path d="M28 42Q4 109 86 125Q53 129 31 102Q10 76 28 42Z" fill="white"/>
+    <path fill="#6176c1" stroke="white" stroke-width="3.5" d="M89 20L116 57L89 103L62 57Z"/>
+    <path fill="url(#moon)" d="M89 27L111 57L89 95L67 57Z"/>
+    <path fill="#6d9bdc" d="M89 27V57H67ZM89 95V57H111Z"/>
+    <path fill="white" d="M89 35Q90 55 105 57Q90 60 89 84Q88 60 73 57Q88 55 89 35Z"/>
+    <path fill="#ffe59f" stroke="#5a77b6" stroke-width="2.3" d="M121 10Q123 24 134 26Q123 28 121 42Q119 28 108 26Q119 24 121 10Z"/>
+  </g>
+</svg>

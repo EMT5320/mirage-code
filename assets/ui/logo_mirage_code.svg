@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title">
+  <title id="title">MIRAGE☆CODE　幻影暗号 ＊ 秘密的放学后</title>
+  <defs>
+    <linearGradient id="ocean" x2="0" y2="1">
+      <stop stop-color="#087ecf"/><stop offset=".37" stop-color="#28bfee"/>
+      <stop offset=".48" stop-color="#62d9f8"/><stop offset=".49" stop-color="#31b5f2"/>
+      <stop offset=".8" stop-color="#3177dd"/><stop offset="1" stop-color="#414db5"/>
+    </linearGradient>
+    <linearGradient id="violet" x2="0" y2="1">
+      <stop stop-color="#4e67d7"/><stop offset=".4" stop-color="#919cfa"/>
+      <stop offset=".48" stop-color="#b6c5ff"/><stop offset=".49" stop-color="#8694ef"/>
+      <stop offset=".83" stop-color="#5255be"/><stop offset="1" stop-color="#353c9a"/>
+    </linearGradient>
+    <linearGradient id="sun" x1=".25" x2=".6" y2="1">
+      <stop stop-color="#fff8a6"/><stop offset=".38" stop-color="#ffce51"/>
+      <stop offset=".7" stop-color="#ff8a79"/><stop offset="1" stop-color="#ed528d"/>
+    </linearGradient>
+    <linearGradient id="orbit"><stop stop-color="#57cfed"/><stop offset=".56" stop-color="#97b6f7"/><stop offset="1" stop-color="#f294be"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-30%" width="120%" height="170%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#173f89" flood-opacity=".38"/>
+    </filter>
+    <path id="light" d="M0-18Q2-2 14 0Q2 2 0 18Q-2 2-14 0Q-2-2 0-18Z"/>
+    <!-- 笔画共用 100 单位字高，字端以同一方向斜切。 -->
+    <path id="mirage" fill-rule="evenodd" d="M0 100V0H23L49 49L75 0H96V100H75V37L50 81H46L21 37V91L12 100Z
+      M107 0H129V91L120 100H107Z
+      M140 100V0H186C208 0 220 12 220 32Q220 55 200 63L214 100H190L172 66H162V100ZM162 19V48H184C202 48 202 19 184 19Z
+      M221 100L258 0H282L319 100H295L288 79H251L244 100ZM257 60H282L270 23Z
+      M401 11L388 28Q378 18 365 18C326 18 325 82 364 82Q374 82 381 77V61H358L367 44H402V88Q386 102 363 102C296 102 296-2 365-2Q387-2 401 11Z
+      M413 0H482L472 19H435V40H473L464 59H435V81H482L472 100H413Z"/>
+    <path id="code" fill-rule="evenodd" d="M681 13L667 29C646 7 618 20 618 50C618 80 647 94 668 70L683 84C651 120 595 100 595 50C595 3 647-20 681 13Z
+      M733-2C797-2 797 102 733 102C669 102 669-2 733-2ZM733 18C699 18 699 82 733 82C767 82 767 18 733 18Z
+      M790 0H825C895 0 895 100 825 100H790ZM812 20V80H825C865 80 865 20 825 20Z
+      M884 0H955L945 19H906V40H945L936 59H906V81H955L945 100H884Z"/>
+    <g id="letters"><use href="#mirage"/><use href="#code"/></g>
+    <path id="cipher" d="M0-91C6-27 13-13 66 0C14 10 6 26 0 79C-7 26-14 11-66 0C-13-13-7-27 0-91Z"/>
+    <g id="tail" fill="none" stroke-linecap="round">
+      <path stroke="white" stroke-width="5" d="M0 0H118M55 7H130"/>
+      <path stroke="#70bdeb" stroke-width="2" d="M0 0H118M55 7H130"/>
+      <path fill="#73cafa" stroke="white" stroke-width="2.5" d="M20-8L28 0L20 8L12 0ZM4-4L8 0L4 4L0 0Z"/>
+    </g>
+  </defs>
+  <g filter="url(#shadow)">
+    <g transform="rotate(-1.6 480 125)">
+      <g transform="translate(538 123) rotate(10)">
+        <circle r="79" fill="none" stroke="#fff" stroke-width="5"/>
+        <circle r="79" fill="none" stroke="#76c7f1" stroke-width="2" stroke-dasharray="95 6 8 6 3 6"/>
+        <circle r="70" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="1.5 5.37"/>
+        <ellipse rx="154" ry="43" transform="rotate(-33)" fill="none" stroke="white" stroke-width="7"/>
+        <ellipse rx="154" ry="43" transform="rotate(-33)" fill="none" stroke="url(#orbit)" stroke-width="3"/>
+      </g>
+      <g transform="translate(37 69) skewX(-11) scale(.95 1.08)" stroke-linejoin="round">
+        <use href="#letters" transform="translate(0 3)" stroke="#82a8de" stroke-width="15"/>
+        <use href="#letters" stroke="white" stroke-width="15"/>
+        <use href="#letters" stroke="#3c61b6" stroke-width="2.6"/>
+        <use href="#mirage" fill="url(#ocean)"/><use href="#code" fill="url(#violet)"/>
+        <path stroke="white" opacity=".7" stroke-width="1.8" fill="none" d="M3 27V3H21L33 26M78 3H93V18M110 23V3H126M143 17V3H186Q204 3 211 14M253 22L260 3H280M330 16Q356-8 393 10M416 21V3H476M611 19Q637-10 672 10M701 16Q730-12 764 14M793 24V3H823Q848 3 860 17M887 21V3H948"/>
+      </g>
+      <g transform="translate(538 123) rotate(10)" stroke-linejoin="round">
+        <use href="#cipher" fill="url(#sun)" stroke="white" stroke-width="10"/>
+        <use href="#cipher" fill="url(#sun)" stroke="#ff9b61" stroke-width="1.8"/>
+        <path fill="#fff8bc" d="M0-77V0L-19-13Q-5-23 0-77M0 0L19 12L54 0Z"/>
+        <path fill="white" d="M0-39Q4-6 32 0Q4 6 0 39Q-4 6-32 0Q-4-6 0-39Z"/>
+        <path fill="#ff8989" d="M0-12L7 0L0 12L-7 0Z"/>
+      </g>
+      <path fill="white" d="M419 190Q502 189 647 75Q539 179 419 190Z"/>
+      <use href="#light" transform="translate(656 48) scale(1.18)" fill="#ff92ae" stroke="white" stroke-width="3.5"/>
+      <use href="#light" transform="translate(422 189) scale(.76)" fill="#ffcf65" stroke="white" stroke-width="3"/>
+      <use href="#light" transform="translate(79 73) scale(1.04)" fill="white"/>
+      <use href="#light" transform="translate(769 133) scale(.86)" fill="white"/>
+      <use href="#light" transform="translate(898 48) scale(.68)" fill="#fff497" stroke="white" stroke-width="3"/>
+    </g>
+    <g transform="translate(480 231)">
+      <use href="#tail" x="-402"/><use href="#tail" transform="translate(402) scale(-1 1)"/>
+      <path fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round" d="M-274-20H283L270 0L274 22H-283L-270 0Z"/>
+      <path fill="#d9f5ff" d="M-274-20H-226L-255-15L-269 14L-270 0ZM274 22H224L253 16L269-14L270 0Z"/>
+      <g fill="#294984" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, Hiragino Sans GB, sans-serif" font-size="34" font-weight="700" letter-spacing="7">
+        <text x="-229" y="12">幻影暗号</text><text x="-7" y="12">秘密的放学后</text>
+      </g>
+      <g transform="translate(-39) rotate(12)" fill="none" stroke="#fa7794" stroke-width="5.5" stroke-linecap="round"><path d="M0-12V12M-10.4-6L10.4 6M-10.4 6L10.4-6"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 128" role="img" aria-label="白鸦 White Rook">
+  <defs>
+    <linearGradient id="porcelain" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e4faff"/><stop offset="1" stop-color="#8ab9e4"/></linearGradient>
+    <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#66dcf8"/><stop offset="1" stop-color="#376aba"/></linearGradient>
+    <g id="wing" stroke="#244477" stroke-width="3" stroke-linejoin="round">
+      <path d="M6 23L54 42L60 76L31 63Z" fill="url(#porcelain)"/>
+      <path d="M6 23L47 53L60 76L37 58Z" fill="url(#sky)"/>
+      <path d="M22 58L57 81L54 92L36 80Z" fill="url(#porcelain)"/>
+    </g>
+  </defs>
+  <path fill="#244477" stroke="#fff" stroke-width="4" d="M80 5L126 49V77L80 122L34 77V49Z"/>
+  <path fill="none" stroke="#88dcf6" stroke-width="2.5" d="M66 24L80 11L94 24M61 95L80 114L99 95"/>
+  <use href="#wing"/><use href="#wing" transform="translate(160) scale(-1 1)"/>
+  <g stroke="#244477" stroke-width="3" stroke-linejoin="round">
+    <path fill="url(#porcelain)" d="M53 28H65V40H74V28H86V40H95V28H107V48L97 57L101 81L109 91H51L59 81L63 57L53 48Z"/>
+    <path fill="#fff" d="M55 83H105L110 93H50Z"/>
+    <path d="M59 53H101"/>
+  </g>
+  <path fill="#284c81" d="M80 57L89 68L80 80L71 68Z"/><path fill="#77e2fc" d="M80 62L85 68L80 74L75 68Z"/>
+</svg>

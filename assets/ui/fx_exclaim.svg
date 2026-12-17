@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 144" role="img" aria-label="惊叹">
+  <defs>
+    <linearGradient id="candy" x2=".22" y2="1"><stop stop-color="#ffb885"/><stop offset=".53" stop-color="#ff7d70"/><stop offset="1" stop-color="#ff477a"/></linearGradient>
+    <linearGradient id="lemon" x2="0" y2="1"><stop stop-color="#fff39a"/><stop offset="1" stop-color="#ffad3e"/></linearGradient>
+    <path id="bang" d="M-8 68L-17 5C-20-13 20-13 17 5L8 68Q0 73-8 68ZM-12 93A12 12 0 1 0 12 93A12 12 0 1 0-12 93Z"/>
+    <g id="shine" stroke="#fff" stroke-linecap="round" fill="none"><path d="M-8 5L-6 19" stroke-width="5"/><path d="M-4 89L-3 88" stroke-width="4"/></g>
+  </defs>
+  <g stroke-linejoin="round">
+    <g transform="translate(108 44) rotate(20) scale(.83)"><use href="#bang" stroke="white" stroke-width="15"/><use href="#bang" fill="url(#lemon)" stroke="#ed8c3d" stroke-width="5"/><use href="#shine"/></g>
+    <g transform="translate(43 22) rotate(-8)"><use href="#bang" stroke="white" stroke-width="13"/><use href="#bang" fill="url(#candy)" stroke="#db4261" stroke-width="4.5"/><use href="#shine"/></g>
+    <path fill="#ffca43" stroke="white" stroke-width="3.5" d="M17 78L6 54L20 61L23 45L33 75L21 68ZM85 7L79 33L94 16ZM118 91L145 79L136 94L144 97L113 106L126 94Z"/>
+  </g>
+</svg>

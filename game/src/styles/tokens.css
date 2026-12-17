@@ -1,0 +1,188 @@
+/* 晴空玻璃 × 银翼加密。尺寸为 1280×720 的舞台逻辑像素，整台等比缩放。 */
+:root {
+  --mc-pearl: #fffdf7;
+  --mc-ice: #edf8ff;
+  --mc-silver: #b9cee4;
+  --mc-sky: #48c8ef;
+  --mc-indigo: #4856ae;
+  --mc-gold: #ffd681;
+  --mc-rose: #ff8ca8;
+  --mc-midnight: #0f172e;
+
+  --mc-shio: #7fb8e8;
+  --mc-shio-tint: #e6f4ff;
+  --mc-shio-glow: #70caff66;
+  --mc-rino: #8a7cf6;
+  --mc-rino-tint: #efecff;
+  --mc-rino-glow: #a597ff66;
+  --mc-mahiru: #f5a623;
+  --mc-mahiru-tint: #fff2d6;
+  --mc-mahiru-glow: #ffbd5166;
+  --mc-reina: #d94b6e;
+  --mc-reina-tint: #ffe9ef;
+  --mc-reina-glow: #ff739666;
+  --mc-ren: #5cc27e;
+  --mc-ren-tint: #e5f9ed;
+  --mc-ren-glow: #67dfa066;
+  --mc-saku: #4a90d9;
+  --mc-saku-tint: #e4f0ff;
+  --mc-saku-glow: #65baff66;
+  --mc-npc: #94a3b8;
+  --mc-npc-tint: #eff3f8;
+  --mc-npc-glow: #a6b9d066;
+
+  --mc-font-cjk: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  --mc-font-display: "Avenir Next", "Nunito Sans", "Trebuchet MS", var(--mc-font-cjk);
+  --mc-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --mc-heading: 700 32px/42px var(--mc-font-display);
+  --mc-menu: 700 22px/30px var(--mc-font-display);
+  --mc-name: 700 20px/28px var(--mc-font-cjk);
+  --mc-dialogue: 500 22px/36px var(--mc-font-cjk);
+  --mc-choice: 600 20px/30px var(--mc-font-cjk);
+  --mc-body: 500 16px/26px var(--mc-font-cjk);
+  --mc-action: 700 13px/18px var(--mc-font-display);
+  --mc-telemetry: 600 12px/18px var(--mc-font-mono);
+
+  --mc-radius-sm: 8px;
+  --mc-radius: 16px;
+  --mc-radius-lg: 28px;
+  --mc-cut: 14px;
+  --mc-angle: -12deg;
+  --mc-frost: blur(17px) saturate(118%);
+  --mc-ease: cubic-bezier(.2,.7,.2,1);
+  --mc-bounce: cubic-bezier(.2,1.45,.36,1);
+  --mc-tap: 100ms;
+  --mc-hover: 180ms;
+  --mc-enter: 280ms;
+  --mc-scene: 600ms;
+  --mc-z-bg: 0;
+  --mc-z-character: 10;
+  --mc-z-cg: 20;
+  --mc-z-fx: 30;
+  --mc-z-hud: 40;
+  --mc-z-comms: 45;
+  --mc-z-dialogue: 50;
+  --mc-z-choice: 60;
+  --mc-z-toast: 70;
+  --mc-z-modal: 80;
+  --mc-z-confirm: 90;
+}
+
+/* 基础模式也可在独立预览窗上显式重置。 */
+:root, [data-hud-mode="normal"], [data-hud-mode="briefing"] {
+  --mc-ink: #1b3157;
+  --mc-muted: #465d7b;
+  --mc-accent: #1672b5;
+  --mc-signal: #2bc6ed;
+  --mc-glass: rgba(249, 253, 255, .89);
+  --mc-solid: #f5faff;
+  --mc-raised: rgba(255, 255, 255, .96);
+  --mc-rim: #ffffffed;
+  --mc-rule: #7babc962;
+  --mc-sheen: linear-gradient(112deg, #fffdf77a, #ffffff00 46%, #bfeaff4d);
+  --mc-shadow: 0 8px 28px #1d54842b, 0 2px 5px #22537e15;
+  --mc-scrim: #18365d4d;
+  --mc-focus: #155ab6;
+}
+
+[data-hud-mode="briefing"] {
+  --mc-accent: #08647b;
+  --mc-signal: #1cc9ca;
+  --mc-glass: rgba(233, 251, 255, .91);
+  --mc-rule: #47aebd80;
+  --mc-sheen: linear-gradient(112deg, #ffffff85, #ffffff00 45%, #8dece933);
+}
+
+[data-hud-mode="stealth"], [data-hud-mode="alert"] {
+  --mc-ink: #f4f9ff;
+  --mc-muted: #c6def7;
+  --mc-accent: #91eaff;
+  --mc-signal: #5cdfff;
+  --mc-glass: rgba(15, 23, 46, .78);
+  --mc-solid: #1a2848;
+  --mc-raised: rgba(30, 46, 79, .96);
+  --mc-rim: #c2e7ff91;
+  --mc-rule: #89c9f855;
+  --mc-sheen: linear-gradient(112deg, #7291ee24, #bddfff00 54%, #4cbbff1c);
+  --mc-shadow: 0 8px 28px #10235440, 0 0 16px #59ccff14;
+  --mc-scrim: #17245063;
+  --mc-focus: #9feeff;
+}
+
+[data-hud-mode="alert"] {
+  --mc-accent: #ffbacc;
+  --mc-signal: #ff7894;
+  --mc-rule: #ff9cb070;
+  --mc-sheen: linear-gradient(112deg, #ff77931f, #ff8fad00 48%, #7593f51c);
+  --mc-focus: #ffd687;
+}
+
+/* 在名牌、通讯窗或选项各自的根节点绑定角色，避免改写整个场景的强调色。 */
+[data-speaker="shio"]   { --mc-speaker: var(--mc-shio);   --mc-tint: var(--mc-shio-tint);   --mc-glow: var(--mc-shio-glow); }
+[data-speaker="rino"]   { --mc-speaker: var(--mc-rino);   --mc-tint: var(--mc-rino-tint);   --mc-glow: var(--mc-rino-glow); }
+[data-speaker="mahiru"] { --mc-speaker: var(--mc-mahiru); --mc-tint: var(--mc-mahiru-tint); --mc-glow: var(--mc-mahiru-glow); }
+[data-speaker="reina"]  { --mc-speaker: var(--mc-reina);  --mc-tint: var(--mc-reina-tint);  --mc-glow: var(--mc-reina-glow); }
+[data-speaker="ren"]    { --mc-speaker: var(--mc-ren);    --mc-tint: var(--mc-ren-tint);    --mc-glow: var(--mc-ren-glow); }
+[data-speaker="saku"]   { --mc-speaker: var(--mc-saku);   --mc-tint: var(--mc-saku-tint);   --mc-glow: var(--mc-saku-glow); }
+[data-speaker="npc"]    { --mc-speaker: var(--mc-npc);    --mc-tint: var(--mc-npc-tint);    --mc-glow: var(--mc-npc-glow); }
+
+.mc-glass-panel, .mc-btn {
+  box-sizing: border-box;
+  color: var(--mc-ink);
+  background: var(--mc-sheen), var(--mc-glass);
+  border: 1px solid var(--mc-rim);
+  border-radius: var(--mc-radius);
+  box-shadow: inset 0 0 0 1px var(--mc-rule), var(--mc-shadow);
+  -webkit-backdrop-filter: var(--mc-frost);
+  backdrop-filter: var(--mc-frost);
+}
+
+/* 仅裁底板；悬挂名牌、外阴影和焦点环由未裁切的父节点承载。 */
+.mc-chamfer {
+  clip-path: polygon(var(--mc-cut) 0, 100% 0, 100% calc(100% - var(--mc-cut)),
+    calc(100% - var(--mc-cut)) 100%, 0 100%, 0 var(--mc-cut));
+}
+
+.mc-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 20px;
+  border-radius: var(--mc-radius-sm);
+  font: var(--mc-body);
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform var(--mc-hover) var(--mc-bounce), color var(--mc-hover) var(--mc-ease),
+    background-color var(--mc-hover) var(--mc-ease), border-color var(--mc-hover) var(--mc-ease);
+}
+
+.mc-btn:is([aria-pressed="true"], [aria-current="true"], :focus-visible) {
+  color: var(--mc-accent);
+  background-color: var(--mc-raised);
+  border-color: var(--mc-signal);
+}
+.mc-btn:focus-visible { outline: 3px solid var(--mc-focus); outline-offset: 3px; }
+@media (hover: hover) {
+  .mc-btn:not(:disabled, [aria-disabled="true"]):hover {
+    transform: translateY(-3px);
+    background-color: var(--mc-raised);
+    border-color: var(--mc-speaker, var(--mc-signal));
+  }
+}
+.mc-btn:not(:disabled, [aria-disabled="true"]):active {
+  transform: translateY(1px) scale(.985);
+  transition-duration: var(--mc-tap);
+}
+.mc-btn:is(:disabled, [aria-disabled="true"]) { color: var(--mc-muted); opacity: .62; cursor: not-allowed; }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .mc-glass-panel, .mc-btn { background-color: var(--mc-solid); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --mc-tap: 0ms; --mc-hover: 0ms; --mc-enter: 0ms; --mc-scene: 0ms; }
+  .mc-btn:not(:disabled, [aria-disabled="true"]):is(:hover, :active) { transform: none; }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 156" role="img" aria-label="星光闪耀">
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#ffffc0"/><stop offset="1" stop-color="#ffe79a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" x2=".6" y2="1"><stop stop-color="#fff9ba"/><stop offset=".53" stop-color="#ffd968"/><stop offset="1" stop-color="#ffac6d"/></linearGradient>
+    <g id="star" stroke-linejoin="round">
+      <circle r="55" fill="url(#halo)"/>
+      <path d="M0-51C5-14 9-9 39 0C9 7 5 14 0 51C-5 14-9 7-39 0C-9-9-5-14 0-51Z" fill="url(#gold)" stroke="white" stroke-width="5"/>
+      <path d="M0-30Q2-4 22 0Q2 4 0 30Q-2 4-22 0Q-2-4 0-30Z" fill="#fffef6"/>
+    </g>
+  </defs>
+  <use href="#star" transform="translate(60 69) rotate(8)"/>
+  <use href="#star" transform="translate(123 109) rotate(-8) scale(.65)"/>
+  <use href="#star" transform="translate(124 29) scale(.46)"/>
+  <g fill="#fff" stroke-width="2.5"><path stroke="#ffc2ce" d="M30 118L37 129L30 140L23 129Z"/><path stroke="#8ce1ff" d="M92 12L97 20L92 28L87 20Z"/><circle stroke="#ffe39f" cx="14" cy="35" r="4"/><circle stroke="#ffc2ce" cx="147" cy="71" r="3"/></g>
+</svg>

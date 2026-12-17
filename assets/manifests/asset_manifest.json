@@ -1,0 +1,259 @@
+{
+  "project": "MIRAGE☆CODE",
+  "version": "0.1.0-demo",
+  "updatedAt": "2026-12-17",
+  "resolution": {
+    "stage": {
+      "width": 1920,
+      "height": 1080
+    },
+    "sprite": {
+      "width": 1024,
+      "height": 1536
+    }
+  },
+  "backgrounds": [
+    {
+      "id": "bg_title_island",
+      "name": "苍海学园岛晴空全景",
+      "file": "backgrounds/bg_title_island.png",
+      "scene": "Title Screen",
+      "priority": "P0",
+      "status": "ready"
+    },
+    {
+      "id": "bg_safehouse_morning",
+      "name": "白鸦安全屋客厅（清晨）",
+      "file": "backgrounds/bg_safehouse_morning.png",
+      "scene": "Prologue Act 1",
+      "priority": "P0",
+      "status": "ready"
+    },
+    {
+      "id": "bg_classroom_day",
+      "name": "星穹学园高二教室（白天）",
+      "file": "backgrounds/bg_classroom_day.png",
+      "scene": "Prologue & Ch1",
+      "priority": "P0",
+      "status": "ready"
+    },
+    {
+      "id": "bg_infirmary_secret",
+      "name": "保健室与帘后全息战术屏",
+      "file": "backgrounds/bg_infirmary_secret.png",
+      "scene": "Prologue Briefing & Branch C",
+      "priority": "P0",
+      "status": "ready"
+    },
+    {
+      "id": "bg_server_night",
+      "name": "旧馆服务器机房（深夜）",
+      "file": "backgrounds/bg_server_night.png",
+      "scene": "Prologue Climax",
+      "priority": "P0",
+      "status": "ready"
+    }
+  ],
+  "characters": [
+    {
+      "id": "shio",
+      "name": "雾岛 汐",
+      "codename": "Silver",
+      "themeColor": "#7FB8E8",
+      "outfits": {
+        "uniform": {
+          "expressions": [
+            "normal",
+            "smile",
+            "shy",
+            "panic"
+          ],
+          "baseDir": "characters/shio/uniform",
+          "priority": "P0",
+          "status": "ready"
+        },
+        "agent": {
+          "expressions": [
+            "serious",
+            "smug",
+            "shy",
+            "panic"
+          ],
+          "baseDir": "characters/shio/agent",
+          "priority": "P0",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "id": "rino",
+      "name": "浅仓 璃乃",
+      "codename": "Cipher",
+      "themeColor": "#8A7CF6",
+      "outfits": {
+        "uniform": {
+          "expressions": [
+            "normal",
+            "smug",
+            "sleepy",
+            "shy"
+          ],
+          "baseDir": "characters/rino/uniform",
+          "priority": "P0",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "id": "mahiru",
+      "name": "橘 真昼",
+      "codename": "Flash",
+      "themeColor": "#F5A623",
+      "outfits": {
+        "uniform": {
+          "expressions": [
+            "normal",
+            "wink",
+            "shy"
+          ],
+          "baseDir": "characters/mahiru/uniform",
+          "priority": "P0",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "id": "reina",
+      "name": "绯宫 玲奈",
+      "codename": "Queen",
+      "themeColor": "#D94B6E",
+      "outfits": {
+        "doctor": {
+          "expressions": [
+            "normal",
+            "tease",
+            "serious",
+            "shy"
+          ],
+          "baseDir": "characters/reina/doctor",
+          "priority": "P0",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "id": "ren",
+      "name": "佐伯 莲",
+      "codename": null,
+      "themeColor": "#5CC27E",
+      "outfits": {
+        "uniform": {
+          "expressions": [
+            "normal",
+            "grin",
+            "panic"
+          ],
+          "baseDir": "characters/ren/uniform",
+          "priority": "P1",
+          "status": "ready"
+        }
+      }
+    }
+  ],
+  "cg": [
+    {
+      "id": "cg_locker_mask",
+      "name": "深夜储物柜零距离贴贴（面罩滑落）",
+      "file": "cg/cg_locker_mask.png",
+      "scene": "Prologue Climax",
+      "priority": "P0",
+      "status": "ready"
+    },
+    {
+      "id": "cg_locker_blush",
+      "name": "深夜储物柜零距离贴贴（圣代闹钟社死差分）",
+      "file": "cg/cg_locker_blush.png",
+      "scene": "Prologue Climax",
+      "priority": "P0",
+      "status": "ready"
+    }
+  ],
+  "audio": {
+    "bgm": [
+      {
+        "id": "bgm_title",
+        "mood": "清爽海风钢琴轻电音",
+        "file": "audio/bgm/bgm_title.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "bgm_daily",
+        "mood": "明快俏皮校园日常电音",
+        "file": "audio/bgm/bgm_daily.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "bgm_stealth",
+        "mood": "摩登潜行电子节拍",
+        "file": "audio/bgm/bgm_stealth.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "bgm_comedy",
+        "mood": "欢快滑稽掉马喜剧曲",
+        "file": "audio/bgm/bgm_comedy.mp3",
+        "status": "planned"
+      }
+    ],
+    "se": [
+      {
+        "id": "se_click",
+        "desc": "UI 确认轻点音",
+        "file": "audio/se/se_click.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_comms_on",
+        "desc": "骨传导耳麦接通声",
+        "file": "audio/se/se_comms_on.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_clash",
+        "desc": "潜行交手格挡音效",
+        "file": "audio/se/se_clash.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_alarm",
+        "desc": "机房低频红外警报",
+        "file": "audio/se/se_alarm.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_locker_close",
+        "desc": "金属储物柜关门声",
+        "file": "audio/se/se_locker_close.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_heartbeat",
+        "desc": "紧绷清晰的心跳声",
+        "file": "audio/se/se_heartbeat.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_parfait_alarm",
+        "desc": "反差萌草莓圣代抢购铃声",
+        "file": "audio/se/se_parfait_alarm.mp3",
+        "status": "planned"
+      },
+      {
+        "id": "se_phone_vibe",
+        "desc": "加密简讯震动提示音",
+        "file": "audio/se/se_phone_vibe.mp3",
+        "status": "planned"
+      }
+    ]
+  }
+}

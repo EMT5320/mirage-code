@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 120" role="img" aria-label="害羞脸红">
+  <defs>
+    <radialGradient id="blush"><stop stop-color="#ff6a79" stop-opacity=".7"/><stop offset=".56" stop-color="#ff7886" stop-opacity=".41"/><stop offset="1" stop-color="#ff9394" stop-opacity="0"/></radialGradient>
+    <linearGradient id="heart" x2=".25" y2="1"><stop stop-color="#ffb7ca"/><stop offset="1" stop-color="#ff688e"/></linearGradient>
+    <g id="cheek"><ellipse rx="39" ry="24" fill="url(#blush)"/><path d="M-18 5L-9-6M-7 7L3-7M5 7L15-6M17 4L22-3" stroke="#f3526e" stroke-width="3.2" opacity=".85" stroke-linecap="round"/></g>
+  </defs>
+  <use href="#cheek" x="41" y="83"/><use href="#cheek" x="127" y="83"/>
+  <g transform="rotate(16 112 36)" stroke-linejoin="round">
+    <path id="h" d="M111 59C101 53 82 44 82 29C82 11 103 9 111 24C118 9 140 11 140 29C140 44 122 52 111 59Z" fill="url(#heart)"/>
+    <use href="#h" stroke="#fffafa" stroke-width="8"/><use href="#h" stroke="#ee6484" stroke-width="3"/>
+    <path fill="none" stroke="white" stroke-width="5" stroke-linecap="round" d="M90 29Q91 21 98 22"/>
+    <circle cx="91" cy="36" r="2.3" fill="white"/>
+  </g>
+  <path fill="#fff1a3" stroke="white" stroke-width="2.4" d="M61 30Q63 44 73 45Q63 46 61 59Q59 46 49 45Q59 44 61 30Z"/>
+  <path fill="#ff92b0" stroke="white" stroke-width="2" d="M33 39C19 32 18 20 25 18Q30 16 34 21Q43 12 47 21Q50 29 33 39Z"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" role="img" aria-label="气鼓鼓">
+  <defs>
+    <linearGradient id="hot" x2=".35" y2="1"><stop stop-color="#ffb068"/><stop offset=".48" stop-color="#ff7578"/><stop offset="1" stop-color="#f03e5d"/></linearGradient>
+    <path id="vein" d="M-53-15Q-17-17-15-53L-6-50Q-3-3-50-6Z"/>
+    <g id="pop"><use href="#vein"/><use href="#vein" transform="rotate(90)"/><use href="#vein" transform="rotate(180)"/><use href="#vein" transform="rotate(270)"/></g>
+  </defs>
+  <g transform="translate(66 66) rotate(15)" stroke-linejoin="round">
+    <use href="#pop" stroke="white" stroke-width="12"/>
+    <use href="#pop" stroke="#d73556" fill="url(#hot)" stroke-width="3.5"/>
+    <path d="M-41-12Q-27-14-22-20M11-43L12-37M42 11Q31 11 24 16M-11 41L-13 34" stroke="#fff1d7" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

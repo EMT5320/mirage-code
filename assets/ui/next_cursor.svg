@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="继续阅读">
+  <style>
+    @keyframes pulse { 0%, 30% { transform: rotate(0deg); } 85%, 100% { transform: rotate(90deg); } }
+    @keyframes bob { 50% { transform: translateY(3px); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .star { transform-origin: 24px 17px; animation: pulse 2.4s ease-in-out infinite; }
+      .arrow { animation: bob 1.2s ease-in-out infinite; }
+    }
+  </style>
+  <defs><linearGradient id="azure" x2="0" y2="1"><stop stop-color="#50d9f6"/><stop offset="1" stop-color="#475ec3"/></linearGradient></defs>
+  <g class="arrow" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7 23L24 39L41 23" stroke="white" stroke-width="8"/>
+    <path d="M7 23L24 39L41 23" stroke="url(#azure)" stroke-width="4"/>
+  </g>
+  <g class="star"><path d="M24 2Q26 15 39 17Q26 19 24 32Q22 19 9 17Q22 15 24 2Z" fill="url(#azure)" stroke="white" stroke-width="2.5"/><path d="M24 11L29 17L24 23L19 17Z" fill="#fff3b8"/></g>
+</svg>

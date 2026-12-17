@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" role="img" aria-label="红温蒸汽">
+  <defs>
+    <linearGradient id="cloud" x2=".15" y2="1"><stop stop-color="#fff"/><stop offset=".49" stop-color="#fff8ee"/><stop offset="1" stop-color="#ffadc1"/></linearGradient>
+    <g id="puff" stroke-linecap="round" stroke-linejoin="round">
+      <path id="s" fill="url(#cloud)" d="M47 104Q20 88 31 66C10 66 5 45 18 35C14 15 42 3 54 22C78 13 87 42 70 52C76 65 61 77 49 71Q34 81 47 104Z"/>
+      <use href="#s" fill="url(#cloud)" stroke="white" stroke-width="9"/>
+      <use href="#s" fill="url(#cloud)" stroke="#ff829a" stroke-width="4"/>
+      <path d="M22 50Q24 57 34 56Q39 55 42 61Q48 67 56 63M55 32Q64 29 67 38" fill="none" stroke="#ffc3ca" stroke-width="5"/>
+      <path d="M26 32Q27 23 37 23" stroke="white" stroke-width="6" fill="none"/>
+    </g>
+  </defs>
+  <use href="#puff" transform="translate(1 20) rotate(-11 45 62) scale(.88)"/>
+  <use href="#puff" transform="translate(75 -2) rotate(12 45 62)"/>
+  <g fill="none" stroke-linecap="round"><path d="M61 115L66 126M92 111L88 124M76 88V104" stroke="white" stroke-width="9"/><path d="M61 115L66 126M92 111L88 124M76 88V104" stroke="#ff7494" stroke-width="4"/></g>
+</svg>
